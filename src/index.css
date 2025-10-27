@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair:ital,opsz,wght@0,5..1200,300..900;1,5..1200,300..900&family=Story+Script&display=swap');
+
+@import "tailwindcss";
+
+:root {
+  --primary-color: #f59e0b;   /* Indigo */
+  --secondary-color: #fb923c; /* Amber */
+}
+@layer components {
+  .primary-btn{
+    @apply bg-orange-400 text-white font-semibold py-3 px-6 rounded-md hover:!scale-110 duration-300;
+  }
+}
+@layer utilities{
+  .drop-shadow{
+    filter: drop-shadow(-6px 8px 15px rgba(0,0,0.2))
+  }
+}
